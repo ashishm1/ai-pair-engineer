@@ -1,0 +1,7 @@
+API_KEY=<GROQ_API_KEY>
+
+# Optional
+LANGSMITH_TRACING=true
+LANGSMITH_ENDPOINT=https://apac.api.smith.langchain.com
+LANGSMITH_API_KEY=<KEY>
+LANGSMITH_PROJECT="AI-Pair-Programmer"

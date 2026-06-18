@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE Related
+.idea/
+
+# Secrets & Venv
+.env
+.venv/
+.idea/
+.ruff_cache/
